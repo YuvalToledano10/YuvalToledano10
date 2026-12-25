@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Yuval Toledano 👋
 
-<!--
-**YuvalToledano10/YuvalToledano10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science & Statistics student at Ben-Gurion University (GPA 90)** — I turn sports and performance data into decisions.
 
-Here are some ideas to get you started:
+- 💼 **Data Analyst Intern** at BACCA, a sports-betting startup
+- ⚽ Building an interactive **player-performance dashboard** for Hapoel Be'er Sheva FC's youth academy, as part of BGU's Game Changers community
+- 🎥 Developing a **computer-vision model** that evaluates how football players escape pressure (proof of concept)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tools
+
+**Languages:** Python · R · SQL  
+**Data & BI:** pandas · NumPy · scikit-learn · tidyverse · ggplot2 · Excel · Tableau  
+**Methods:** Regression & statistical inference · Machine learning · Data visualization · Dashboards
+
+## 📌 Featured Projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [⚽ EPL Goal-Scoring Regression](https://github.com/YuvalToledano10/epl-goals-regression) | Multiple regression on 9,379 Premier League matches: each extra shot adds ~0.07 goals (≈14 shots per goal), with diagnostics and a robustness check | R |
+
+*More projects coming soon: a football performance dashboard and a pressure-escape computer-vision model.*
+
+## 📬 Contact
+
+[LinkedIn](https://www.linkedin.com/in/yuval-toledano-405279406/) · [yuvalt2108@gmail.com](mailto:yuvalt2108@gmail.com)
