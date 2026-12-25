@@ -16,9 +16,10 @@
 
 | Project | What it shows | Tools |
 |---|---|---|
+| [⚽ Football Arrival Dashboard](https://github.com/YuvalToledano10/football-arrival-dashboard) · [Live demo](https://yuvaltoledano10.github.io/football-arrival-dashboard/) | Interactive coaching tool: estimates which player reaches any point on the pitch first, using a kinematic model of each player’s sprint profile. Built for Hapoel Be’er Sheva FC’s youth academy (public version uses synthetic data) | React · TypeScript · Vitest |
 | [⚽ EPL Goal-Scoring Regression](https://github.com/YuvalToledano10/epl-goals-regression) | Multiple regression on 9,379 Premier League matches: each extra shot adds ~0.07 goals (≈14 shots per goal), with diagnostics and a robustness check | R |
 
-*More projects coming soon: a football performance dashboard and a pressure-escape computer-vision model.*
+*More projects coming soon, including a pressure-escape computer-vision model.*
 
 ## 📬 Contact
 
